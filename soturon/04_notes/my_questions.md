@@ -31,3 +31,7 @@ VS Codeで main.typ を開き、⌘⇧P から Tinymist の「メインファイ
 ## 2026-12-25　目次の項目間を広げるには？
 
 template.typ で章用の規則の直前に `show outline.entry: set block(above: 9pt)` を追加する。章の上の余白は既存の level: 1 の above を調整する。目次タイトル直下は main.typ の #v(35pt) で調整できる。
+
+## 2026-12-27　参考文献はどう付ける？
+
+原資料の該当箇所を本人と確認後、references.bib に登録し、本文の主張の直後に @文献キー を置く。08_references.typ の bibliography を有効化すると main.typ で番号と一覧を管理できる。現在の章単体の設定では文献を読み込まないため、引用を含む章は main.typ でプレビューする。

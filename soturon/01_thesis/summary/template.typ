@@ -2,6 +2,9 @@
   set page(paper: "a4", margin: (x: 20mm, top: 64pt, bottom: 80pt))
   set text(lang: "ja", font: "Noto Serif JP", size: 9pt,
     top-edge: 0.88em, bottom-edge: 0.12em)
+  // 原稿の句読点は組版時に半角へ統一
+  show regex("[、，]"): _ => ","
+  show regex("[。．]"): _ => "."
   show regex("[A-Za-z0-9]+"): set text(font: "Times New Roman")
   set par(spacing: 0pt, leading: 1.5pt)
   text(size: 12pt, id)
